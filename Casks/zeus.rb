@@ -11,8 +11,8 @@
 # depends_on below is Homebrew's symbolic spelling of the same floor the helper
 # receives as a number and writes into the appcast: both change together.
 cask "zeus" do
-  version "0.51.0"
-  sha256 "985935d872366947a6ac017f8e3ca43a2a75eb1b65a3a8f4dbd559377b6bafc2"
+  version "0.52.0"
+  sha256 "b80bc53d18fbb93491cccbad053c25f5c2202f53763fd9063aead7a070aa1e72"
 
   url "https://zeusmode.ai/releases/Zeus-#{version}.dmg"
   name "Zeus"
